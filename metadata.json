@@ -1,0 +1,6 @@
+{
+  "name": "PipelineGuard - Oil Pipeline Leak Detection & Cybersecurity",
+  "description": "Intelligent oil pipeline monitoring, edge computing leak detection, and advanced cryptographic security system with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
